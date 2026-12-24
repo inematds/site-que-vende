@@ -80,6 +80,33 @@ O que saber antes de rodar:
 | Exemplos | `exemplos/ruim/` e `exemplos/bom/` | o mesmo negócio fictício: um falha nos 5, o outro passa nos 5 |
 | Testes | `tests/rodar.sh` | 38 verificações: o ruim falha com o motivo certo, o bom passa, as amostras funcionam e 7 casos que já enganaram o auditor |
 
+## Quanto custa
+
+O guia, o kit e o auditor são gratuitos, sem cobrança por uso. Medir o site não gasta IA. Para criar ou consertar a página com IA, você usa o agente de código que já tem, dentro do limite do seu plano. Confira o preço no site oficial. A hospedagem do site é por sua conta.
+
+- **🧠 IA:** O agente de código cria a página a partir do seu pedido, conserta o que falhou e ajusta a amostra grátis. Isso gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** O auditor abre a página no seu computador, mede os 5 padrões e grava o relatório. O quiz e a calculadora também funcionam sem IA.
+
+## O que vem no kit
+
+Este kit serve para descobrir, com medidas, por que o site do seu negócio parece barato e saber o que consertar para ele não perder cliente à toa. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Medidor dos 5 padrões](skill/site-que-vende/scripts/auditar.js)**: abre a sua página em tamanho de computador e de celular e diz quais dos cinco padrões passam ou falham.
+- **[Relatório e lista de consertos](skill/site-que-vende/scripts/auditar.js)**: grava um relatório com fotos da página e, para o que falhou, uma lista de consertos para colar na sua IA.
+- **[Passo a passo para a sua IA](skill/site-que-vende/SKILL.md)**: orienta a IA em cinco passos: perguntar, medir, consertar, medir de novo e pedir a sua revisão.
+- **[Perguntas antes do design](skill/site-que-vende/referencias/brief.md)**: traz nove perguntas sobre cliente, texto, foto e cores, e um pedido pronto para completar e colar na IA.
+- **[Calculadora e quiz para o seu site](skill/site-que-vende/amostras/amostra.js)**: mostra ao visitante uma estimativa de preço ou uma indicação na hora, com os números e as perguntas que você define.
+
+**O que vem junto**
+
+- **[Modelo da calculadora e do quiz](skill/site-que-vende/amostras/exemplo.html)**: mostra as duas amostras funcionando numa página, prontas para copiar e adaptar.
+- **[Manual da calculadora e do quiz](skill/site-que-vende/referencias/amostras.md)**: explica cada ajuste das amostras: perguntas, contas, moeda, idioma e cores.
+- **[Explicação dos 5 padrões](skill/site-que-vende/referencias/cinco-padroes.md)**: conta a ideia de cada padrão, o que o medidor confere e de onde vêm os números citados.
+- **[Exemplo ruim e exemplo bom](exemplos)**: compara duas páginas do mesmo negócio fictício: uma falha nos cinco padrões e a outra passa em todos.
+- **[Testes do kit](tests/rodar.sh)**: confere se o medidor reprova a página ruim, aprova a boa e acerta casos que já o enganaram.
+
 ## O processo, do início ao fim (7 passos)
 
 🧠 = sessão com a pessoa (gasta tokens) · ⚙️ = script (zero token) · 👤 = você

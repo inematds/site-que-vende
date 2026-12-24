@@ -78,6 +78,33 @@ Qué debes saber antes de ejecutar:
 | Ejemplos | `exemplos/ruim/` y `exemplos/bom/` | el mismo negocio ficticio: uno falla en los 5 patrones y el otro los supera |
 | Pruebas | `tests/rodar.sh` | 38 verificaciones: el malo falla por el motivo correcto, el bueno pasa, las muestras funcionan y 7 casos que ya engañaron al auditor |
 
+## Cuánto cuesta
+
+La guía, el kit y el auditor son gratuitos, sin cobro por uso. Medir el sitio no gasta IA. Para crear o corregir la página con IA, usas el agente de código que ya tienes, dentro del límite de tu plan. Consulta el precio en el sitio oficial. El hosting del sitio corre por tu cuenta.
+
+- **🧠 IA:** El agente de código crea la página a partir de tu pedido, corrige lo que falló y ajusta la muestra gratis. Eso gasta el límite de tu plan.
+- **⚙️ Programa, sin IA:** El auditor abre la página en tu computadora, mide los 5 patrones y guarda el informe. El quiz y la calculadora también funcionan sin IA.
+
+## Qué incluye el kit
+
+Este kit te ayuda a descubrir, con mediciones, por qué el sitio de tu negocio se ve barato y a saber qué corregir para que no pierda clientes sin razón. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Medidor de los 5 patrones](skill/site-que-vende/scripts/auditar.js)**: abre tu página en tamaño de computadora y de celular y te dice cuáles de los cinco patrones pasan o fallan.
+- **[Informe y lista de correcciones](skill/site-que-vende/scripts/auditar.js)**: guarda un informe con capturas de la página y, para lo que falló, una lista de correcciones para pegar en tu IA.
+- **[Paso a paso para tu IA (en portugués)](skill/site-que-vende/SKILL.md)**: guía a la IA en cinco pasos: preguntar, medir, corregir, medir de nuevo y pedir tu revisión.
+- **[Preguntas antes del diseño (en portugués)](skill/site-que-vende/referencias/brief.md)**: trae nueve preguntas sobre cliente, texto, foto y colores, y una solicitud lista para completar y pegar en la IA.
+- **[Calculadora y quiz para tu sitio](skill/site-que-vende/amostras/amostra.js)**: le muestra al visitante una estimación de precio o una recomendación al instante, con los números y las preguntas que tú defines.
+
+**Lo que viene incluido**
+
+- **[Plantilla de la calculadora y del quiz](skill/site-que-vende/amostras/exemplo.html)**: muestra las dos muestras funcionando en una página, listas para copiar y adaptar.
+- **[Manual de la calculadora y del quiz (en portugués)](skill/site-que-vende/referencias/amostras.md)**: explica cada ajuste de las muestras: preguntas, cálculos, moneda, idioma y colores.
+- **[Explicación de los 5 patrones (en portugués)](skill/site-que-vende/referencias/cinco-padroes.md)**: cuenta la idea de cada patrón, lo que el medidor revisa y de dónde vienen los números citados.
+- **[Ejemplo malo y ejemplo bueno](exemplos)**: compara dos páginas del mismo negocio ficticio: una falla en los cinco patrones y la otra pasa en todos.
+- **[Pruebas del kit](tests/rodar.sh)**: comprueba que el medidor repruebe la página mala, apruebe la buena y acierte en casos que ya lo engañaron.
+
 ## El proceso, de principio a fin (7 pasos)
 
 🧠 = sesión con la persona (consume tokens) · ⚙️ = script (cero tokens) · 👤 = tú

@@ -78,6 +78,33 @@ What to know before running:
 | Examples | `exemplos/ruim/` and `exemplos/bom/` | the same fictional business: one fails all 5, the other passes all 5 |
 | Tests | `tests/rodar.sh` | 38 checks: the bad example fails for the right reason, the good one passes, the samples work, and 7 cases that have fooled the auditor before |
 
+## How much it costs
+
+The guide, the kit, and the auditor are free, with no charge per use. Measuring the site doesn't use any AI. To create or fix the page with AI, you use the coding agent you already have, within your plan's limit. Check the price on the official site. Hosting the site is up to you.
+
+- **🧠 AI:** The coding agent creates the page from your prompt, fixes what failed, and adjusts the free sample. This uses your plan's limit.
+- **⚙️ Software, no AI:** The auditor opens the page on your computer, measures the 5 patterns, and saves the report. The quiz and the calculator also work without AI.
+
+## What’s in the kit
+
+This kit helps you find out, with measurements, why your business's site looks cheap and what to fix so it doesn't lose customers for no reason. Here’s what you get:
+
+**The main pieces**
+
+- **[5-pattern measuring tool](skill/site-que-vende/scripts/auditar.js)**: opens your page on desktop and phone and tells you which of the five patterns pass or fail.
+- **[Report and list of fixes](skill/site-que-vende/scripts/auditar.js)**: saves a report with screenshots of the page and, for whatever failed, a list of fixes to paste into your AI.
+- **[Step-by-step for your AI (in Portuguese)](skill/site-que-vende/SKILL.md)**: guides the AI through five steps: ask, measure, fix, measure again, and ask for your review.
+- **[Questions before design (in Portuguese)](skill/site-que-vende/referencias/brief.md)**: gives you nine questions about customer, text, photo, and colors, plus a ready-made prompt to fill in and paste into your AI.
+- **[Calculator and quiz for your site](skill/site-que-vende/amostras/amostra.js)**: shows the visitor a price estimate or a recommendation on the spot, using the numbers and questions you define.
+
+**What comes with it**
+
+- **[Calculator and quiz template](skill/site-que-vende/amostras/exemplo.html)**: shows the two samples working on a page, ready to copy and adapt.
+- **[Calculator and quiz manual (in Portuguese)](skill/site-que-vende/referencias/amostras.md)**: explains every setting in the samples: questions, calculations, currency, language, and colors.
+- **[Explanation of the 5 patterns (in Portuguese)](skill/site-que-vende/referencias/cinco-padroes.md)**: covers the idea behind each pattern, what the measuring tool checks, and where the cited numbers come from.
+- **[Bad example and good example](exemplos)**: compares two pages for the same fictional business: one fails all five patterns and the other passes them all.
+- **[Kit tests](tests/rodar.sh)**: check whether the measuring tool fails the bad page, passes the good one, and gets right the cases that have fooled it before.
+
 ## The process, from start to finish (7 steps)
 
 🧠 = session with a person (uses tokens) · ⚙️ = script (zero tokens) · 👤 = you

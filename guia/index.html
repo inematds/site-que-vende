@@ -145,7 +145,7 @@
   ul.lim{padding-left:1.2em;margin:0;max-width:78ch} ul.lim li{margin:.6em 0}
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px 6px}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -188,7 +188,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">Em resumo</span>
+  <span class="kicker chip">Para que serve este kit</span>
   <p>O site-que-vende é um kit que mede, no navegador, os cinco padrões que separam o site que traz cliente do site "bonito e barato" feito com IA, e diz o que consertar. Ele serve para quem tem um negócio pequeno ou faz sites para negócios pequenos. O kit abre a sua página no computador e no celular, mede texto, cor, camadas, movimento e amostra grátis, e devolve um relatório com a lista de consertos pronta para colar no seu agente de código (o programa de IA que edita os arquivos para você). Para usar, você precisa de Node.js e de um terminal.</p>
 </div></section>
 
@@ -423,6 +423,55 @@
     <figure class="shot"><img src="assets/marca-texto.jpg" alt="Mapa do marca-texto do exemplo ruim: cada lugar onde a cor do botão aparece fora de clique está contornado" loading="lazy" width="1000" height="1125"><figcaption><strong>O mapa do marca-texto.</strong> No exemplo ruim, o auditor contornou os 35 lugares onde a cor do botão aparece sem ser clique: 9 bordas, 11 textos, 11 títulos e 4 ícones ou selos.</figcaption></figure>
     <figure class="shot"><img src="assets/relatorio.jpg" alt="Trecho do relatorio.html do exemplo ruim: 0 de 5, com a lista de falhas e de consertos do padrão 1" loading="lazy" width="1000" height="745"><figcaption><strong>O relatório.</strong> O <code>relatorio.html</code> mostra a nota, cada falha medida, o que fazer e as medidas uma a uma.</figcaption></figure>
   </div>
+</div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Quanto custa</span>
+<h2>O que é grátis e o que gasta IA</h2>
+<p class="sub">O guia, o kit e o auditor são gratuitos, sem cobrança por uso. Medir o site não gasta IA. Para criar ou consertar a página com IA, você usa o agente de código que já tem, dentro do limite do seu plano. Confira o preço no site oficial. A hospedagem do site é por sua conta.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>O agente de código cria a página a partir do seu pedido, conserta o que falhou e ajusta a amostra grátis. Isso gasta o limite do seu plano.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sem IA</h3><p>O auditor abre a página no seu computador, mede os 5 padrões e grava o relatório. O quiz e a calculadora também funcionam sem IA.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quem faz</th><th>O que gasta</th><th>Onde se troca o modelo</th></tr>
+<tr><td data-l="Etapa">Responder às perguntas sobre o negócio</td><td data-l="Quem faz">🙋 Você, com ajuda da IA se quiser</td><td data-l="O que gasta">nada; com IA, limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Criar a página com o pedido pronto (pule se o site já existe)</td><td data-l="Quem faz">🧠 Seu agente de código</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Medir os 5 padrões e gerar o relatório</td><td data-l="Quem faz">⚙️ Auditor no seu computador</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Consertar o que falhou com a lista do relatório</td><td data-l="Quem faz">🧠 Seu agente de código</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Configurar o quiz ou a calculadora com os números do negócio</td><td data-l="Quem faz">🧠 Seu agente de código, com os seus números</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Medir de novo depois dos consertos</td><td data-l="Quem faz">⚙️ Auditor no seu computador</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Olhar as fotos da página e decidir se publica</td><td data-l="Quem faz">🙋 Você</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+</table></div>
+<p class="cu-n">O kit não escolhe o modelo: vale o que estiver aberto no seu agente. Cada nova volta de conserto gasta mais do plano, e o kit sugere no máximo 3.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">O que vem no kit</span>
+<h2>Tudo o que você recebe, em uma lista</h2>
+<p class="sub">Este kit serve para descobrir, com medidas, por que o site do seu negócio parece barato e saber o que consertar para ele não perder cliente à toa. Para isso, você recebe tudo o que está na lista abaixo. É grátis e aberto. O medidor roda no seu computador e precisa de Node.js e de um terminal; a sua IA pode usar cada peça com você.</p>
+<div class="duas">
+<div class="bloco">
+<h3>As peças principais</h3>
+<ul class="lista sim">
+<li><div><strong>Medidor dos 5 padrões</strong><span>abre a sua página em tamanho de computador e de celular e diz quais dos cinco padrões passam ou falham.</span></div></li>
+<li><div><strong>Relatório e lista de consertos</strong><span>grava um relatório com fotos da página e, para o que falhou, uma lista de consertos para colar na sua IA.</span></div></li>
+<li><div><strong>Passo a passo para a sua IA</strong><span>orienta a IA em cinco passos: perguntar, medir, consertar, medir de novo e pedir a sua revisão.</span></div></li>
+<li><div><strong>Perguntas antes do design</strong><span>traz nove perguntas sobre cliente, texto, foto e cores, e um pedido pronto para completar e colar na IA.</span></div></li>
+<li><div><strong>Calculadora e quiz para o seu site</strong><span>mostra ao visitante uma estimativa de preço ou uma indicação na hora, com os números e as perguntas que você define.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O que vem junto</h3>
+<ul class="lista sim">
+<li><div><strong>Modelo da calculadora e do quiz</strong><span>mostra as duas amostras funcionando numa página, prontas para copiar e adaptar.</span></div></li>
+<li><div><strong>Manual da calculadora e do quiz</strong><span>explica cada ajuste das amostras: perguntas, contas, moeda, idioma e cores.</span></div></li>
+<li><div><strong>Explicação dos 5 padrões</strong><span>conta a ideia de cada padrão, o que o medidor confere e de onde vêm os números citados.</span></div></li>
+<li><div><strong>Exemplo ruim e exemplo bom</strong><span>compara duas páginas do mesmo negócio fictício: uma falha nos cinco padrões e a outra passa em todos.</span></div></li>
+<li><div><strong>Testes do kit</strong><span>confere se o medidor reprova a página ruim, aprova a boa e acerta casos que já o enganaram.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="guia"><div class="wrap">

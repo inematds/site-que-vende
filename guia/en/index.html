@@ -145,7 +145,7 @@
   ul.lim{padding-left:1.2em;margin:0;max-width:78ch} ul.lim li{margin:.6em 0}
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px 6px}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -188,7 +188,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">In short</span>
+  <span class="kicker chip">What this kit is for</span>
   <p>site-que-vende is a kit that measures five patterns in a browser that distinguish a site that brings in customers from a site that looks “pretty and cheap” and was made with AI, then tells you what to fix. It’s for people who own a small business or build sites for small businesses. The kit opens your page on desktop and phone, measures text, color, layers, motion, and free sample, then returns a report with a list of fixes ready to paste into your coding agent (the AI program that edits files for you). To use it, you need Node.js and a terminal.</p>
 </div></section>
 
@@ -423,6 +423,55 @@
     <figure class="shot"><img src="../assets/marca-texto.jpg" alt="Highlighter map of the bad example: every place where the button color appears outside a click is outlined" loading="lazy" width="1000" height="1125"><figcaption><strong>The highlighter map.</strong> In the bad example, the auditor outlined all 35 places where the button color appears without being clickable: 9 borders, 11 text elements, 11 headlines, and 4 icons or badges. (Screenshot in Portuguese.)</figcaption></figure>
     <figure class="shot"><img src="../assets/relatorio.jpg" alt="Excerpt from relatorio.html of the bad example: 0 de 5, with the list of failures and fixes for pattern 1" loading="lazy" width="1000" height="745"><figcaption><strong>The report.</strong> <code>relatorio.html</code> shows the score, each measured failure, what to do, and the measurements one by one. (Screenshot in Portuguese.)</figcaption></figure>
   </div>
+</div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">How much it costs</span>
+<h2>What’s free and what uses AI</h2>
+<p class="sub">The guide, the kit, and the auditor are free, with no charge per use. Measuring the site doesn't use any AI. To create or fix the page with AI, you use the coding agent you already have, within your plan's limit. Check the price on the official site. Hosting the site is up to you.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 AI</h3><p>The coding agent creates the page from your prompt, fixes what failed, and adjusts the free sample. This uses your plan's limit.</p></div>
+<div class="cu-c"><h3>⚙️ Software, no AI</h3><p>The auditor opens the page on your computer, measures the 5 patterns, and saves the report. The quiz and the calculator also work without AI.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Step</th><th>Who does it</th><th>What it uses</th><th>Where to change the model</th></tr>
+<tr><td data-l="Step">Answer the questions about the business</td><td data-l="Who does it">🙋 You, with help from AI if you want</td><td data-l="What it uses">nothing; with AI, your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+<tr><td data-l="Step">Create the page with the ready-made prompt (skip if the site already exists)</td><td data-l="Who does it">🧠 Your coding agent</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+<tr><td data-l="Step">Measure the 5 patterns and generate the report</td><td data-l="Who does it">⚙️ Auditor on your computer</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+<tr><td data-l="Step">Fix what failed using the list from the report</td><td data-l="Who does it">🧠 Your coding agent</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+<tr><td data-l="Step">Set up the quiz or the calculator with the business's numbers</td><td data-l="Who does it">🧠 Your coding agent, with your numbers</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+<tr><td data-l="Step">Measure again after the fixes</td><td data-l="Who does it">⚙️ Auditor on your computer</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+<tr><td data-l="Step">Look at the photos of the page and decide whether to publish</td><td data-l="Who does it">🙋 You</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+</table></div>
+<p class="cu-n">The kit doesn't choose the model: it uses whatever is open in your agent. Each new round of fixes uses more of your plan, and the kit suggests 3 at most.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">What’s in the kit</span>
+<h2>Everything you get, in one list</h2>
+<p class="sub">This kit helps you find out, with measurements, why your business's site looks cheap and what to fix so it doesn't lose customers for no reason. You get everything in the list below. It's free and open. The measuring tool runs on your computer and needs Node.js and a terminal; your AI can use each piece with you.</p>
+<div class="duas">
+<div class="bloco">
+<h3>The main pieces</h3>
+<ul class="lista sim">
+<li><div><strong>5-pattern measuring tool</strong><span>opens your page on desktop and phone and tells you which of the five patterns pass or fail.</span></div></li>
+<li><div><strong>Report and list of fixes</strong><span>saves a report with screenshots of the page and, for whatever failed, a list of fixes to paste into your AI.</span></div></li>
+<li><div><strong>Step-by-step for your AI (in Portuguese)</strong><span>guides the AI through five steps: ask, measure, fix, measure again, and ask for your review.</span></div></li>
+<li><div><strong>Questions before design (in Portuguese)</strong><span>gives you nine questions about customer, text, photo, and colors, plus a ready-made prompt to fill in and paste into your AI.</span></div></li>
+<li><div><strong>Calculator and quiz for your site</strong><span>shows the visitor a price estimate or a recommendation on the spot, using the numbers and questions you define.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>What comes with it</h3>
+<ul class="lista sim">
+<li><div><strong>Calculator and quiz template</strong><span>shows the two samples working on a page, ready to copy and adapt.</span></div></li>
+<li><div><strong>Calculator and quiz manual (in Portuguese)</strong><span>explains every setting in the samples: questions, calculations, currency, language, and colors.</span></div></li>
+<li><div><strong>Explanation of the 5 patterns (in Portuguese)</strong><span>covers the idea behind each pattern, what the measuring tool checks, and where the cited numbers come from.</span></div></li>
+<li><div><strong>Bad example and good example</strong><span>compares two pages for the same fictional business: one fails all five patterns and the other passes them all.</span></div></li>
+<li><div><strong>Kit tests</strong><span>check whether the measuring tool fails the bad page, passes the good one, and gets right the cases that have fooled it before.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="guia"><div class="wrap">

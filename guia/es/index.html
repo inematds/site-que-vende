@@ -145,7 +145,7 @@
   ul.lim{padding-left:1.2em;margin:0;max-width:78ch} ul.lim li{margin:.6em 0}
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px 6px}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -188,7 +188,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">En resumen</span>
+  <span class="kicker chip">Para qué sirve este kit</span>
   <p>El site-que-vende es un kit que mide, en el navegador, los cinco patrones que distinguen el sitio que atrae clientes del sitio «bonito y barato» hecho con IA, y te dice qué corregir. Sirve para quienes tienen un negocio pequeño o crean sitios para negocios pequeños. El kit abre tu página en la computadora y en el celular, mide texto, color, capas, movimiento y muestra gratis, y te entrega un informe con la lista de correcciones lista para copiar y pegar en tu agente de código (el programa de IA que edita los archivos por ti). Para usarlo, necesitas Node.js y una terminal.</p>
 </div></section>
 
@@ -423,6 +423,55 @@
     <figure class="shot"><img src="../assets/marca-texto.jpg" alt="Mapa del resaltador del ejemplo malo: está marcado el contorno de cada lugar donde aparece el color del botón sin que haya un clic" loading="lazy" width="1000" height="1125"><figcaption><strong>El mapa del resaltador.</strong> En el ejemplo malo, el auditor marcó el contorno de los 35 lugares donde aparece el color del botón sin ser un clic: 9 bordes, 11 textos, 11 títulos y 4 iconos o sellos. (Captura en portugués.)</figcaption></figure>
     <figure class="shot"><img src="../assets/relatorio.jpg" alt="Fragmento de relatorio.html del ejemplo malo: 0 de 5, con la lista de fallas y correcciones del patrón 1" loading="lazy" width="1000" height="745"><figcaption><strong>El informe.</strong> El <code>relatorio.html</code> muestra la calificación, cada falla medida, qué hacer y las medidas una por una. (Captura en portugués.)</figcaption></figure>
   </div>
+</div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Cuánto cuesta</span>
+<h2>Qué es gratis y qué gasta IA</h2>
+<p class="sub">La guía, el kit y el auditor son gratuitos, sin cobro por uso. Medir el sitio no gasta IA. Para crear o corregir la página con IA, usas el agente de código que ya tienes, dentro del límite de tu plan. Consulta el precio en el sitio oficial. El hosting del sitio corre por tu cuenta.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>El agente de código crea la página a partir de tu pedido, corrige lo que falló y ajusta la muestra gratis. Eso gasta el límite de tu plan.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sin IA</h3><p>El auditor abre la página en tu computadora, mide los 5 patrones y guarda el informe. El quiz y la calculadora también funcionan sin IA.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quién lo hace</th><th>Qué gasta</th><th>Dónde se cambia el modelo</th></tr>
+<tr><td data-l="Etapa">Responder las preguntas sobre el negocio</td><td data-l="Quién lo hace">🙋 Tú, con ayuda de la IA si quieres</td><td data-l="Qué gasta">nada; con IA, límite de tu plan</td><td data-l="Dónde se cambia el modelo">el modelo de la sesión abierta</td></tr>
+<tr><td data-l="Etapa">Crear la página con el pedido listo (sáltalo si el sitio ya existe)</td><td data-l="Quién lo hace">🧠 Tu agente de código</td><td data-l="Qué gasta">límite de tu plan</td><td data-l="Dónde se cambia el modelo">el modelo de la sesión abierta</td></tr>
+<tr><td data-l="Etapa">Medir los 5 patrones y generar el informe</td><td data-l="Quién lo hace">⚙️ Auditor en tu computadora</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Corregir lo que falló con la lista del informe</td><td data-l="Quién lo hace">🧠 Tu agente de código</td><td data-l="Qué gasta">límite de tu plan</td><td data-l="Dónde se cambia el modelo">el modelo de la sesión abierta</td></tr>
+<tr><td data-l="Etapa">Configurar el quiz o la calculadora con los números del negocio</td><td data-l="Quién lo hace">🧠 Tu agente de código, con tus números</td><td data-l="Qué gasta">límite de tu plan</td><td data-l="Dónde se cambia el modelo">el modelo de la sesión abierta</td></tr>
+<tr><td data-l="Etapa">Medir de nuevo después de las correcciones</td><td data-l="Quién lo hace">⚙️ Auditor en tu computadora</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Mirar las fotos de la página y decidir si publicas</td><td data-l="Quién lo hace">🙋 Tú</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+</table></div>
+<p class="cu-n">El kit no elige el modelo: vale el que esté abierto en tu agente. Cada nueva vuelta de corrección gasta más del plan, y el kit sugiere como máximo 3.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">Qué incluye el kit</span>
+<h2>Todo lo que recibes, en una lista</h2>
+<p class="sub">Este kit te ayuda a descubrir, con mediciones, por qué el sitio de tu negocio se ve barato y a saber qué corregir para que no pierda clientes sin razón. Para eso, recibes todo lo que está en la lista de abajo. Es gratis y abierto. El medidor corre en tu computadora y necesita Node.js y una terminal; tu IA puede usar cada pieza contigo.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Las piezas principales</h3>
+<ul class="lista sim">
+<li><div><strong>Medidor de los 5 patrones</strong><span>abre tu página en tamaño de computadora y de celular y te dice cuáles de los cinco patrones pasan o fallan.</span></div></li>
+<li><div><strong>Informe y lista de correcciones</strong><span>guarda un informe con capturas de la página y, para lo que falló, una lista de correcciones para pegar en tu IA.</span></div></li>
+<li><div><strong>Paso a paso para tu IA (en portugués)</strong><span>guía a la IA en cinco pasos: preguntar, medir, corregir, medir de nuevo y pedir tu revisión.</span></div></li>
+<li><div><strong>Preguntas antes del diseño (en portugués)</strong><span>trae nueve preguntas sobre cliente, texto, foto y colores, y una solicitud lista para completar y pegar en la IA.</span></div></li>
+<li><div><strong>Calculadora y quiz para tu sitio</strong><span>le muestra al visitante una estimación de precio o una recomendación al instante, con los números y las preguntas que tú defines.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Lo que viene incluido</h3>
+<ul class="lista sim">
+<li><div><strong>Plantilla de la calculadora y del quiz</strong><span>muestra las dos muestras funcionando en una página, listas para copiar y adaptar.</span></div></li>
+<li><div><strong>Manual de la calculadora y del quiz (en portugués)</strong><span>explica cada ajuste de las muestras: preguntas, cálculos, moneda, idioma y colores.</span></div></li>
+<li><div><strong>Explicación de los 5 patrones (en portugués)</strong><span>cuenta la idea de cada patrón, lo que el medidor revisa y de dónde vienen los números citados.</span></div></li>
+<li><div><strong>Ejemplo malo y ejemplo bueno</strong><span>compara dos páginas del mismo negocio ficticio: una falla en los cinco patrones y la otra pasa en todos.</span></div></li>
+<li><div><strong>Pruebas del kit</strong><span>comprueba que el medidor repruebe la página mala, apruebe la buena y acierte en casos que ya lo engañaron.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="guia"><div class="wrap">
